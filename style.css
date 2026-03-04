@@ -1,0 +1,29 @@
+/* Navigation Styling */
+.navbar { display: flex; justify-content: space-between; align-items: center; background: #2c3e50; padding: 1rem 2rem; color: white; position: sticky; top: 0; z-index: 1000; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { color: white; text-decoration: none; font-weight: bold; }
+
+/* Uniform Form Styling */
+.contact form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 15px; }
+input { 
+    width: 100%; 
+    padding: 12px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    font-size: 16px;
+}
+input:focus { border-color: #27ae60; outline: none; }
+
+/* Mobile Menu Styles */
+.menu-toggle { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
+.bar { width: 25px; height: 3px; background: white; transition: 0.3s; }
+
+@media (max-width: 768px) {
+    .menu-toggle { display: flex; }
+    .nav-links { 
+        display: none; flex-direction: column; width: 100%; position: absolute; 
+        top: 60px; left: 0; background: #2c3e50; text-align: center; padding: 20px 0;
+    }
+    .nav-links.active { display: flex; }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ftech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toggle Navigation -->
+    <nav class="navbar">
+        <div class="logo">Ftech</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span> 
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Ftech Solutions</h1>
+        <p>Finding solutions for the future.</p>
+    </header>
+
+    <section id="about" class="features">
+        <div class="feature-card"><h3>Fast</h3><p>Speed optimized performance.</p></div>
+        <div class="feature-card"><h3>Secure</h3><p>Top-tier data protection.</p></div>
+        <div class="feature-card"><h3>Responsive</h3><p>Works on every device.</p></div>
+    </section>
+
+    <section id="contact" class="contact">
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="First Name" required>
+            <input type="text" id="surname" placeholder="Surname" required>
+            <input type="tel" id="contact" placeholder="Phone Number" required>  
+            <input type="email" id="email" placeholder="Email Address" required>
+            <button type="submit">Send Message</button>
+            <p id="formFeedback"></p>
+        </form>
+    </section>
+    
+    <section id="dynamicContent" style="text-align:center; margin:20px; font-size:18px; font-weight:bold;">
+    <!-- Messages will appear here when About or Contact Us is clicked -->
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
